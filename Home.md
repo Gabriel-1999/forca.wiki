@@ -1,8 +1,7 @@
-
 <DOCTYPE html>
 <html>
 <head>
-	<title> Try It Yourself </title>
+	<title>Manual</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 </head>
 <head>
